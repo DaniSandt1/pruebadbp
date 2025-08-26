@@ -1,0 +1,3 @@
+C:/Users/mmmmm/Desktop/pruebagitt/cmake-build-debug/CMakeFiles/pruebagitt.dir
+C:/Users/mmmmm/Desktop/pruebagitt/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/mmmmm/Desktop/pruebagitt/cmake-build-debug/CMakeFiles/rebuild_cache.dir
